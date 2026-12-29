@@ -10,10 +10,13 @@
     "typecheck": "astro check"
   },
   "dependencies": {
-    "astro": "^5.5.0"
+    "astro": "^7.5.4"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.4",
     "typescript": "^5.8.2"
+  },
+  "overrides": {
+    "domutils": "^4.1.2"
   }
 }
